@@ -2,7 +2,8 @@ Diagrama e estórias elaborados por Luis Gustavo Aguirre Castanho -
 
 ## Diagrama de casos de uso
 
-[image](https://github.com/user-attachments/assets/ea0a1c8a-cd61-4d69-bdae-43b064de2dcf)
+![image](https://github.com/user-attachments/assets/0ac6759a-485b-4ea4-9399-32f653c32246)
+
 
 ## Estórias
 
