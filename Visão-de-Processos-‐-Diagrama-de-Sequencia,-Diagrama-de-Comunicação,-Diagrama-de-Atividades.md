@@ -1,3 +1,5 @@
+Diagramas elaborados por Julian Teixeira - 10400765
+
 ## Diagrama de sequência
 
 ![image](https://github.com/user-attachments/assets/de3471e5-b554-4454-b694-c72597fd4a9b)
