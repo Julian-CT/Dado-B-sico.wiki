@@ -2,4 +2,4 @@ Diagrama elaborado por Luis Gustavo Aguirre Castanho -
 
 ## Diagrama de deployment
 
-![image](https://github.com/user-attachments/assets/6d4a9390-7aff-4d40-9a08-712ddc622da2)
+![image](https://github.com/user-attachments/assets/0791ef30-8218-4860-9cac-233e24ff996f)
