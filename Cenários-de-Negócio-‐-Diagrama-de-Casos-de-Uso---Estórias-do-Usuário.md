@@ -91,27 +91,4 @@ Diagrama e estórias elaborados por Luis Gustavo Aguirre Castanho -
 
     o o arquivo for gerado e disponibilizado para download.
 
-### 8. Validar os Dados
-
-• Eu como sistema preciso validar os dados inseridos pelo usuário para garantir que eles estejam corretos e consistentes.
-
-• Considero esta história atendida se:
-
-    o for possível validar que os dados correspondem aos tipos de dados definidos (ex: número em campo numérico),
-
-    o for possível exibir uma mensagem de erro caso algum dado seja inválido,
-
-    o os dados sejam armazenados apenas se passarem por todas as validações.
-
-### 9. Armazenar Dados Inseridos
-
-• Eu como sistema preciso armazenar os dados inseridos pelo usuário para garantir que estejam salvos de forma persistente.
-
-• Considero esta história atendida se:
-
-    o os dados forem salvos no banco de dados imediatamente após a inserção,
-
-    o for possível garantir a integridade dos dados armazenados,
-
-    o for possível acessar os dados armazenados em consultas posteriores.
 
